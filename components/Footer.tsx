@@ -297,7 +297,7 @@ export default function Footer() {
           className="mt-8 p-6 rounded-2xl bg-gradient-to-r from-red-900/30 to-orange-900/30 border-2 border-red-700"
         >
           <p className="text-center text-white font-semibold">
-            🚨 If you're experiencing medical emergency symptoms, call 911 or visit your nearest emergency room immediately.
+            🚨 If you&apos;re experiencing medical emergency symptoms, call 911 or visit your nearest emergency room immediately.
           </p>
         </motion.div>
       </div>
